@@ -1,0 +1,61 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <h1 id="h1" class="text-xl p-1 mt-5"></h1>
+    <p id="p1" class="mt-3 p-1"></p>
+
+    <h1 id="h2" class="text-xl mt-3 p-1"></h1>
+    <p id="p2" class="mt-3 p-1"></p>
+
+    <script>
+        document.getElementById("h1").innerHTML = "Web Development Topics";
+        document.getElementById("h1").style.fontSize = "36px";
+        document.getElementById("h1").style.color = "black";
+        document.getElementById("h1").style.fontWeight = "bold";
+
+        document.getElementById("p1").innerHTML = `
+           Web development is divided into two main parts: Frontend and <span class="borders border-black border-b ">Backend</span>.
+           Sometimes developers call <span class="bg-yellow-300">this Fullstack development.</span>    
+        `;
+
+        document.getElementById("h2").innerHTML = "1 Learning Path";
+        document.getElementById("h2").style.fontSize = "28px";
+        document.getElementById("h2").style.color = "black";
+        document.getElementById("h2").style.fontWeight = "bold";
+
+        document.getElementById("p2").innerHTML = `
+             
+              <ul class="list-[upper-roman] list-inside">
+                 <li>Frontend 
+                    <ul class="list-[square] list-inside ml-5">
+                       <li>HTML- Stucture of a website</li>
+                       <li>CSS - styling and design</li>
+                       <li>JavaScript - interactivity</li>
+                    </ul>
+                 </li>
+                 <li>Backend 
+                    <ul class="list-[circle] list-inside ml-5">
+                       <li>JavaScript</li>
+                       <li>Python</li>
+                       <li>PHP</li>
+                    </ul>
+                 </li>
+                 <li>Database
+                    <ul class="list-[circle] list-inside ml-5">
+                       <li>MySQL</li>
+                       <li>PostgreSQL</li>
+                       <li>MongoDB</li>
+                    </ul>
+                 </li>
+              </ul> 
+        `;
+    </script>
+</body>
+</html>

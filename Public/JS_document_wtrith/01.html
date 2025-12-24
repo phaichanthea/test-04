@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <h1 id="hh1" class="text-xl text-center py-5"></h1>
+    <h1 id="hh2" class="text-xl text-center">2</h1>
+    <h1 id="hh3" class="text-xl text-center">3</h1>
+
+    <!-- <h2 class="text-xl text-center mt-5">
+        <script class="text-[12px] text-center">
+            document.write(
+                 `
+                 <ul>
+                    <li>CSS</li>
+                    <li>JSx</li>
+                    <li>Vue</li>
+                </ul>
+                `
+            );
+        </script>
+    </h2> -->
+
+    <script>
+        document.getElementById("hh1").innerHTML = "Hello World 1";
+        document.getElementById("hh1").style.color = "red";
+        document.getElementById("hh1").style.backgroundColor = "yellow";
+        document.getElementById("hh1").style.fontSize = "40px";
+        document.getElementById("hh1").style.fontFamily = "Arial, sans-serif";
+        document.getElementById("hh1").style.textAlign = "center";
+
+
+
+
+        document.getElementById("hh2").innerHTML = "Hello World 2";
+        document.getElementById("hh3").innerHTML = "Hello World 3";
+    </script>
+</body>
+</html>
